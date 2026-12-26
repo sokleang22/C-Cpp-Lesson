@@ -2,6 +2,8 @@
 
 A small, hands-on project for learning the foundations of C and C++. Each lesson is a separate program, so you can build and run one example at a time.
 
+For a larger project that combines the lessons, see [the Gradebook project](projects/README.md). It has a C version and a C++ version.
+
 ## Lessons
 
 | Topic | C | C++ |

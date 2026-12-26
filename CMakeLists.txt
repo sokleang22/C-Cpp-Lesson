@@ -31,3 +31,6 @@ set(CPP_LESSONS
 foreach(lesson IN LISTS CPP_LESSONS)
     add_executable(cpp_${lesson} "cpp/${lesson}.cpp")
 endforeach()
+
+add_executable(c_gradebook "projects/gradebook_c.c")
+add_executable(cpp_gradebook "projects/gradebook_cpp.cpp")
